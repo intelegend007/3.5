@@ -1,0 +1,46 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+.box{
+    width: 800px;
+    height: 800px;
+    margin: 100px auto;
+    border: 2px solid greenyellow;
+    display: flex;
+    align-items: center;
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+.item{
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    position: absolute;
+    animation: pele 4s linear 1s infinite alternate;
+}
+
+
+@keyframes pele {
+   0%{
+    left: 0;
+    top: 0;
+   }25%{
+    left: 75%;
+    top: 0;
+   }50%{
+    left: 75%;
+    top: 75%;
+   }75{
+    left: 0%;
+    top: 75%;
+   }100%{
+    top: 0%;
+    left: 0%;
+   }
+} 
